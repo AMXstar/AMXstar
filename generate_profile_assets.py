@@ -106,7 +106,7 @@ banner, d = background(350)
 stars(d, 350, 10)
 
 center_text(
-    d, 75, "AMAL ALAMRI",
+    d, 75, "AMAL MOHAMMED",
     BIG, WHITE, LAVENDER
 )
 
@@ -193,7 +193,7 @@ for i, line in enumerate(left_lines):
     )
 
 right_lines = [
-    "AMAL ALAMRI",
+    "AMAL MOHAMMED",
     "---------------------------",
     "Role:       IT Student",
     "Location:   Saudi Arabia",
